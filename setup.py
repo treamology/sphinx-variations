@@ -1,12 +1,13 @@
+from runpy import run_path
+
 import setuptools
-from variations import __version__
 
 with open('README.md', 'r') as fh:
     long_description = fh.read()
 
 setuptools.setup(
     name='sphinx-variations',
-    version=__version__,
+    version=run_path('variations/_version.py')['__version__'],
     author='D. Lawrence',
     author_email='trea@treamous.com',
     description='Create multiple variations of your Sphinx HTML documentation.',

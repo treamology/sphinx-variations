@@ -14,7 +14,7 @@ import sphinx.util.build_phase
 import docutils.nodes
 import docutils.io
 
-__version__ = '1.1.1'
+from ._version import __version__
 
 class VariationNode(docutils.nodes.Element):
     """
